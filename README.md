@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2256-minimum-average-difference](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -816,6 +817,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/1732-find-the-highest-altitude) |
 | [1871-jump-game-vii](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/1871-jump-game-vii) |
 | [1872-stone-game-viii](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/1872-stone-game-viii) |
+| [2256-minimum-average-difference](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/2256-minimum-average-difference) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/3312-sorted-gcd-pair-queries) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3714-longest-balanced-substring-ii](https://github.com/Ritanshu1104/LeetCode-Coding-Solutions/tree/master/3714-longest-balanced-substring-ii) |
